@@ -358,6 +358,56 @@ footer {
   padding-top: 20px;
 }
 
+.episode-item {
+  margin-bottom: 12px;
+}
+
+.episode-title {
+  list-style: none;
+  cursor: pointer;
+  padding: 16px 32px 16px 8px;
+  color: var(--main-color);
+  font-size: 1.3rem;
+  font-weight: bold;
+  position: relative;
+  transition: opacity 0.2s;
+}
+
+.episode-title:hover {
+  opacity: 0.7;
+}
+
+.episode-title::-webkit-details-marker {
+  display: none;
+}
+
+.episode-title::after {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-weight: normal;
+  color: #666;
+}
+
+.episode-content {
+  padding: 8px 16px 24px 16px;
+  line-height: 1.8;
+  color: #444;
+  background-color: var(--card-bg);
+  border-radius: 6px;
+  margin-bottom: 16px;
+}
+
+.episode-content p {
+  margin-bottom: 1em;
+}
+
+.episode-content p:last-child {
+  margin-bottom: 0;
+}
+
+
 @media (max-width: 1080px) {
   .header-container {
     flex-wrap: wrap;
